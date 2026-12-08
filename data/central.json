@@ -1,6 +1,366 @@
 {
- "updated": "2026-12-07T13:50:55.815Z",
+ "updated": "2026-12-08T01:48:22.466Z",
  "items": [
+  {
+   "title": "Three injured in compressor blast at private hospital in Kadapa",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/three-injured-in-compressor-blast-at-private-hospital-in-kadapa/article71787600.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-08T01:30:57.000Z"
+  },
+  {
+   "title": "Government forms committee to review financial and pension affairs of universities",
+   "link": "https://www.thehindu.com/news/national/karnataka/government-forms-committee-to-review-financial-and-pension-affairs-of-universities/article71773495.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-08T01:23:30.000Z"
+  },
+  {
+   "title": "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
+   "link": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-08T00:59:28.000Z"
+  },
+  {
+   "title": "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
+   "link": "https://www.thehindu.com/news/national/karnataka/bill-to-regulate-use-of-government-premises-proposal-on-reversing-anti-conversion-act-likely-to-be-brought-before-congress-legislature-party/article71788762.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-08T00:56:19.000Z"
+  },
+  {
+   "title": "Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bill-stand-may-adversely-impact-aimim-asp-prospects-in-up-polls-observers/article71786725.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-08T00:08:07.000Z"
+  },
+  {
+   "title": "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
+   "link": "https://www.thehindu.com/news/national/bihar/bihar-assembly-set-to-ratify-132nd-constitution-amendment-bill-on-delimitation-and-womens-quota-on-december-7/article71785742.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T22:50:14.000Z"
+  },
+  {
+   "title": "Rohit Pawar launches tractor rally demanding drought relief for farmers",
+   "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-launches-tractor-rally-demanding-drought-relief-for-farmers/article71788307.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T21:37:51.000Z"
+  },
+  {
+   "title": "Woman working in entertainment industry arrested with four pistols in Mumbai, forgery angle under probe",
+   "link": "https://www.thehindu.com/news/cities/mumbai/woman-working-in-entertainment-industry-arrested-with-four-pistols-in-mumbai-forgery-angle-under-probe/article71787351.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T21:19:26.000Z"
+  },
+  {
+   "title": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+   "link": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T21:09:17.000Z"
+  },
+  {
+   "title": "Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill",
+   "link": "https://www.thehindu.com/news/national/manipur/manipur-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71786645.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T20:57:01.000Z"
+  },
+  {
+   "title": "Ladakh MP Haneefa, BJP leader Gyalson welcome Ladakh elections; J&K CM says ‘verdict against Centre’s false promises’",
+   "link": "https://www.thehindu.com/news/national/ladakh/ladakh-mp-haneefa-bjp-leader-gyalson-welcome-ladakh-elections-jk-cm-says-verdict-against-centres-false-promises/article71788315.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T20:40:09.000Z"
+  },
+  {
+   "title": "Man dies during altercation between two women in Chickballapur",
+   "link": "https://www.thehindu.com/news/cities/bangalore/man-killed-during-altercation-between-two-women-in-chickballapur/article71786902.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T20:32:02.000Z"
+  },
+  {
+   "title": "Karnataka High Court grants interim bail to Pavithra Gowda to attend brother’s wedding",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-grants-interim-bail-to-pavithra-gowda-to-attend-brothers-wedding/article71787676.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T20:24:09.000Z"
+  },
+  {
+   "title": "Tejashwi should have apologised in Assembly: Rohini Acharya on RJD MPs supporting delimitation bill",
+   "link": "https://www.thehindu.com/news/national/bihar/tejashwi-should-have-apologised-in-assembly-rohini-acharya-on-rjd-mps-supporting-delimitation-bill/article71788869.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T20:16:56.000Z"
+  },
+  {
+   "title": "FIR against Uttarakhand MLA over alleged threats to CM, kin",
+   "link": "https://www.thehindu.com/news/national/uttarakhand/fir-against-uttarakhandmlaover-alleged-threats-to-cm-kin/article71787561.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T20:01:45.000Z"
+  },
+  {
+   "title": "Four arrested for allegedly gang-raping migrant woman in Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/four-arrested-for-allegedly-gang-raping-migrant-woman-in-kochi/article71788715.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T20:01:06.000Z"
+  },
+  {
+   "title": "Years of wait ends,  Panchna dam waters reach 35 villages",
+   "link": "https://www.thehindu.com/news/national/rajasthan/years-of-wait-ends-panchna-dam-waters-reach-35-villages/article71788062.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:59:41.000Z"
+  },
+  {
+   "title": "Authorities demolish 120-odd houses in M.P.’s Satna for airport expansion amid stone-pelting",
+   "link": "https://www.thehindu.com/news/national/madhya-pradesh/authorities-demolish-120-odd-houses-inmps-satnafor-airport-expansion-amid-stone-pelting/article71787994.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:57:26.000Z"
+  },
+  {
+   "title": "Talks on FTAs with U.S. and Canada making significant progress, Foreign Secretary tells House panel",
+   "link": "https://www.thehindu.com/news/national/talks-on-ftas-with-us-and-canada-making-significant-progress-foreign-secretary-tells-house-panel/article71788783.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:52:55.000Z"
+  },
+  {
+   "title": "Safety audit initiated in Fort Kochi ahead of Christmas-New Year festivities",
+   "link": "https://www.thehindu.com/news/national/kerala/safety-audit-initiated-in-fort-kochi-ahead-of-christmas-new-year-festivities/article71788130.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:50:50.000Z"
+  },
+  {
+   "title": "Writer T.D. Ramakrishnan accuses makers of two Malayalam films of borrowing from novel Francis Itty Cora",
+   "link": "https://www.thehindu.com/news/national/kerala/writer-td-ramakrishnan-accuses-makers-of-two-malayalam-films-of-using-incidents-from-novel-francis-itty-cora/article71786849.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:47:36.000Z"
+  },
+  {
+   "title": "Telangana Logistics Policy 2026-31 launched",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-logistics-policy-2026-31-launched/article71788323.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:44:40.000Z"
+  },
+  {
+   "title": "Supreme Court addresses a parental anxiety: How to keep the Internet safe for children | Explained",
+   "link": "https://www.thehindu.com/news/national/supreme-court-address-a-parental-anxiety-how-to-keep-the-internet-safe-for-children-explained/article71599410.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:25:31.000Z"
+  },
+  {
+   "title": "BAPASI announces online slogan competition for college students",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/bapasi-announces-online-slogan-competition-for-college-students/article71788673.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:17:03.000Z"
+  },
+  {
+   "title": "Palaniswami distributes solatium to deceased functionary’s kin",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-distributes-solatium-to-deceased-functionarys-kin/article71788581.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:16:50.000Z"
+  },
+  {
+   "title": "An evening for Chief Minister Revanth Reddy and his grandson at the Air Show",
+   "link": "https://www.thehindu.com/news/national/telangana/an-evening-for-chief-minister-revanth-reddy-and-his-grandson-at-the-air-show/article71788696.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:15:49.000Z"
+  },
+  {
+   "title": "Why bureaucrats are not included in corruption cases against former Ministers? asks Madras High Court judge",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/why-bureaucrats-are-not-included-in-corruption-cases-against-former-ministers-asks-madras-high-court-judge/article71787041.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:15:08.000Z"
+  },
+  {
+   "title": "T.N. submits dissent note at meeting on Cauvery in New Delhi",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-submits-dissent-note-at-meeting-on-cauvery-in-new-delhi/article71788793.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:14:46.000Z"
+  },
+  {
+   "title": "T.N. SC/ST commission seeks explanation from CBFC over Makkal Kaavalan",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-scst-commission-seeks-explanation-from-cbfc-over-makkal-kaavalan/article71788618.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:11:41.000Z"
+  },
+  {
+   "title": "The Hindu Deepa Kolam Contest 2026 comes to  a close",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/the-hindu-deepa-kolam-contest-2026-comes-to-a-close/article71787543.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:10:13.000Z"
+  },
+  {
+   "title": "New openings: on the Ladakh vote",
+   "link": "https://www.thehindu.com/opinion/editorial/new-openings-on-the-ladakh-vote/article71787491.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:09:00.000Z"
+  },
+  {
+   "title": "Every Keralite a partner in shaping Keralam’s future",
+   "link": "https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:08:50.000Z"
+  },
+  {
+   "title": "Indian Coast Guard ship rescues eight fishermen in distress off the Karaikal coast",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/indian-coast-guard-ship-rescues-eight-fishermen-in-distress-off-the-karaikal-coast/article71788597.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:07:15.000Z"
+  },
+  {
+   "title": "Helicopters, fighter jets and military displays turn Bharat Future City into an arena of action",
+   "link": "https://www.thehindu.com/news/national/telangana/helicopters-fighter-jets-and-military-displays-turn-bharat-future-city-into-an-arena-of-action/article71787046.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T19:01:21.000Z"
+  },
+  {
+   "title": "Comic Con brings anime, cosplay and gaming alive at Bharat Future City",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/comic-con-brings-anime-cosplay-and-gaming-alive-at-bharat-future-city/article71787997.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:55:28.000Z"
+  },
+  {
+   "title": "Avoidable tragedy: on Odisha’s hooch tragedy",
+   "link": "https://www.thehindu.com/opinion/editorial/avoidable-tragedy-on-odishas-hooch-tragedy/article71787420.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:53:51.000Z"
+  },
+  {
+   "title": "Punjab CM Mann presses Centre on Kartarpur Corridor; BJP hits back, says closure only temporary",
+   "link": "https://www.thehindu.com/news/national/punjab/punjab-cm-mann-presses-centre-on-kartarpur-corridor-bjp-hits-back-says-closure-only-temporary/article71787602.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:40:49.000Z"
+  },
+  {
+   "title": "Missing tiger spotted on camera trap at Vandalur rescue centre; surveillance intensified",
+   "link": "https://www.thehindu.com/news/cities/chennai/missing-tiger-spotted-on-camera-trap-at-vandalur-rescue-centre-surveillance-intensified/article71786044.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:24:25.000Z"
+  },
+  {
+   "title": "Punjab Congress sends women’s delegation to Delhi to expose AAP’s ‘Sheesh Mahal’",
+   "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-sends-womens-delegation-to-delhi-to-expose-aaps-sheesh-mahal/article71787699.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:19:33.000Z"
+  },
+  {
+   "title": "DYFI seeks filling of vacant posts in government departments",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/dyfi-seeks-filling-of-vacant-posts-in-government-departments/article71788216.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:18:23.000Z"
+  },
+  {
+   "title": "Nagenthran seeks removal of Vanni Arasu from Cabinet",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-seeks-removal-of-vanni-arasu-from-cabinet/article71787549.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:17:31.000Z"
+  },
+  {
+   "title": "Kochi gym owner booked for allegedly cheating customers",
+   "link": "https://www.thehindu.com/news/national/kerala/kochi-gym-owner-booked-for-allegedly-cheating-customers/article71788352.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:09:42.000Z"
+  },
+  {
+   "title": "U.S. debt crisis could shake the world, warns Paul B. Stephan",
+   "link": "https://www.thehindu.com/news/national/kerala/us-debt-crisis-could-shake-the-world-warns-paul-b-stephan/article71788283.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:09:12.000Z"
+  },
+  {
+   "title": "Cochin Devaswom Board ‘fully in charge’ of Vrishchikolsavam, says Kerala HC",
+   "link": "https://www.thehindu.com/news/national/kerala/cochin-devaswom-board-fully-in-charge-of-vrishchikolsavam-says-kerala-hc/article71788430.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:05:13.000Z"
+  },
+  {
+   "title": "Vivekanandan appointed Secretary to T.N. Governor",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/vivekanandan-appointed-secretary-to-tn-governor/article71788717.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:03:21.000Z"
+  },
+  {
+   "title": "Tanker carrying 23 Indians hit by projectile off Khor Fakkan; crew safe, says Sarbananda Sonowal",
+   "link": "https://www.thehindu.com/news/national/tanker-carrying-23-indians-hit-by-projectile-off-khor-fakkan-crew-safe-says-sarbananda-sonowal/article71788736.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T18:00:32.000Z"
+  },
+  {
+   "title": "Adopt path of dialogue, address legitimate demands: Mirwaiz on PoK protests",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/adopt-path-of-dialogue-address-legitimate-demands-mirwaiz-on-pok-protests/article71788418.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:59:35.000Z"
+  },
+  {
+   "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+   "link": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:59:19.000Z"
+  },
+  {
+   "title": "CM inaugurates book fair at Suvarna Soudha in Belagavi",
+   "link": "https://www.thehindu.com/news/national/karnataka/cm-inaugurates-book-fair-at-suvarna-soudha-in-belagavi/article71788566.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:58:19.000Z"
+  },
+  {
+   "title": "Collectors, Singapore officials discuss special training programmes for government employees",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/collectors-singapore-officials-discuss-special-training-programmes-for-government-employees/article71788035.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:57:13.000Z"
+  },
+  {
+   "title": "India, EU to sign free trade pact during Modi’s visit to Brussels",
+   "link": "https://www.thehindu.com/news/national/india-eu-to-sign-free-trade-pact-during-modis-visit-to-brussels/article71788642.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:55:59.000Z"
+  },
+  {
+   "title": "Five NDA-ruled States ratify delimitation Bill",
+   "link": "https://www.thehindu.com/news/national/five-nda-ruled-states-ratify-delimitation-bill/article71788250.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:51:35.000Z"
+  },
+  {
+   "title": "40 villagers leave Garapadu following post election tension",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/post-election-tension-forces-40-villagers-to-leave-garapadu/article71788023.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:45:12.000Z"
+  },
+  {
+   "title": "School workers’ body protests demanding hike in monthly wages of aayas, cooks",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/school-workers-body-protests-demanding-hike-in-monthly-wages-of-aayas-cooks/article71787943.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:44:40.000Z"
+  },
+  {
+   "title": "Unsafe food seized, 3 eateries temporarily shut down at Kozhikode Beach Food Street",
+   "link": "https://www.thehindu.com/news/national/kerala/food-safety-violations-detected-at-eateries-on-kozhikode-beach-food-street/article71787446.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:41:46.000Z"
+  },
+  {
+   "title": "CPI(M) condemns attack on actor Prakash Raj",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-condemns-attack-on-actor-prakash-raj/article71787757.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:38:03.000Z"
+  },
+  {
+   "title": "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
+   "link": "https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:36:02.000Z"
+  },
+  {
+   "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
+   "link": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:35:29.000Z"
+  },
+  {
+   "title": "BEML-led consortium selected for ₹15,000-crore AMCA project",
+   "link": "https://www.thehindu.com/news/national/beml-led-consortium-selected-for-15000-crore-amca-project/article71788514.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:35:24.000Z"
+  },
+  {
+   "title": "Youth arrested for entering high-security zone near Idukki dam",
+   "link": "https://www.thehindu.com/news/national/kerala/youth-arrested-for-entering-high-security-zone-near-idukki-dam/article71788603.ece",
+   "source": "The Hindu - National",
+   "date": "2026-12-07T17:34:48.000Z"
+  },
   {
    "title": "Robotic dog worth ₹20 lakh donated to TTD",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/robotic-dog-worth-20-lakh-donated-to-ttd/article71786965.ece",
@@ -12,12 +372,6 @@
    "link": "https://www.thehindu.com/news/national/kerala/sabari-rail-state-considering-resumption-of-land-acquisition/article71786759.ece",
    "source": "The Hindu - National",
    "date": "2026-12-07T13:43:12.000Z"
-  },
-  {
-   "title": "Helicopters, fighter jets and military displays turn Bharat Future City into an arena of action",
-   "link": "https://www.thehindu.com/news/national/telangana/helicopters-fighter-jets-and-military-displays-turn-bharat-future-city-into-an-arena-of-action/article71787046.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-07T13:42:17.000Z"
   },
   {
    "title": "Chief Minister to take part in ‘Mee Bhoomi–Mee Hakku’ programme in Anantapur district on December 9",
@@ -98,12 +452,6 @@
    "date": "2026-12-07T13:31:43.000Z"
   },
   {
-   "title": "Missing tiger spotted on camera trap at Vandalur rescue centre; surveillance intensified",
-   "link": "https://www.thehindu.com/news/cities/chennai/missing-tiger-spotted-on-camera-trap-at-vandalur-rescue-centre-surveillance-intensified/article71786044.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-07T13:30:39.000Z"
-  },
-  {
    "title": "MLA seeks ₹6 crore initial grant to establish Jayadeva Hospital in Mandya",
    "link": "https://www.thehindu.com/news/national/karnataka/mla-seeks-6-crore-initial-grant-to-establish-jayadeva-hospital-in-mandya/article71787181.ece",
    "source": "The Hindu - National",
@@ -158,12 +506,6 @@
    "date": "2026-12-07T13:24:44.000Z"
   },
   {
-   "title": "Writer T.D. Ramakrishnan accuses makers of two Malayalam films of using incidents from novel Francis Itty Cora",
-   "link": "https://www.thehindu.com/news/national/kerala/writer-td-ramakrishnan-accuses-makers-of-two-malayalam-films-of-using-incidents-from-novel-francis-itty-cora/article71786849.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-07T13:23:50.000Z"
-  },
-  {
    "title": "Realtor found murdered in Hassan",
    "link": "https://www.thehindu.com/news/national/karnataka/realtor-found-murdered-in-hassan/article71787256.ece",
    "source": "The Hindu - National",
@@ -186,12 +528,6 @@
    "link": "https://www.thehindu.com/news/national/karnataka/mysuru-mp-seeks-redesign-of-railway-underpass-to-save-trees/article71787012.ece",
    "source": "The Hindu - National",
    "date": "2026-12-07T13:13:29.000Z"
-  },
-  {
-   "title": "Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bill-stand-may-adversely-impact-aimim-asp-prospects-in-up-polls-observers/article71786725.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-07T13:13:28.000Z"
   },
   {
    "title": "Abhishek Bachchan opens Omega’s new store in Bengaluru",
@@ -564,342 +900,6 @@
    "link": "https://www.thehindu.com/news/national/tamil-nadu/chennai-corporation-reviews-development-works/article71781653.ece",
    "source": "The Hindu - National",
    "date": "2026-12-06T17:41:10.000Z"
-  },
-  {
-   "title": "Highways Department hastens land acquisition for Chennai– Tiruttani High Road; works to commence in four months",
-   "link": "https://www.thehindu.com/news/cities/chennai/highways-department-hastens-land-acquisition-for-chennai-tiruttani-high-road-works-to-commence-in-four-months/article71784507.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:40:13.000Z"
-  },
-  {
-   "title": "Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory",
-   "link": "https://www.thehindu.com/news/national/ladakh/ladakh-delivers-bold-message-at-ballot-boxonly-concrete-steps-not-cosmetics-will-work-in-union-territory/article71784617.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:38:48.000Z"
-  },
-  {
-   "title": "Governor attends Armed Forces Flag Day",
-   "link": "https://www.thehindu.com/news/national/karnataka/governor-attends-armed-forces-flag-day/article71784523.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:38:01.000Z"
-  },
-  {
-   "title": "Activist arrested in Noida protest case can sit for law exams with police escorts: Supreme Court",
-   "link": "https://www.thehindu.com/news/national/activist-arrested-in-noida-protest-case-can-sit-for-law-exams-with-police-escorts-supreme-court/article71783828.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:36:21.000Z"
-  },
-  {
-   "title": "Modi praises Telangana Police’s initiatives on curbing drug abuse",
-   "link": "https://www.thehindu.com/news/national/telangana/modi-praises-telangana-polices-initiatives-on-curbing-drug-abuse/article71784683.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:19:47.000Z"
-  },
-  {
-   "title": "Thief steals priest’s phone after offering prayers at temple in Bengaluru",
-   "link": "https://www.thehindu.com/news/national/karnataka/thief-steals-priests-phone-after-offering-prayers-at-temple-in-bengaluru/article71783391.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:10:52.000Z"
-  },
-  {
-   "title": "Murder accused in 2020 gang rivalry killing arrested in Udupi after six years on the run",
-   "link": "https://www.thehindu.com/news/national/karnataka/murder-accused-in-2020-gang-rivalry-killing-arrested-in-udupi-after-six-years-on-the-run/article71783412.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:07:48.000Z"
-  },
-  {
-   "title": "Bhadradri Kothagudem Collector orders surrender of in-charge DPRO to I&PR Commissionerate",
-   "link": "https://www.thehindu.com/news/national/telangana/bhadradri-kothagudem-collector-orders-surrender-of-in-charge-dpro-to-ipr-commissionerate/article71784632.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T17:03:50.000Z"
-  },
-  {
-   "title": "Four killed as car plunges into canal in Gujarat",
-   "link": "https://www.thehindu.com/news/national/gujarat/patan-car-accident-updates/article71784616.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:48:19.000Z"
-  },
-  {
-   "title": "Congress wins big in Ladakh hill council and municipal committee polls",
-   "link": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:41:18.000Z"
-  },
-  {
-   "title": "Kirti Azad files civil and criminal defamation cases against Mahua Moitra over ‘traitor’ remark",
-   "link": "https://www.thehindu.com/news/national/west-bengal/kirti-azad-files-civil-and-criminal-defamation-cases-against-mahua-moitra-over-traitor-remark/article71783864.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:36:38.000Z"
-  },
-  {
-   "title": "Five students hospitalised after consuming syrup in Kollegal",
-   "link": "https://www.thehindu.com/news/national/karnataka/five-students-hospitalised-after-consuming-syrup-in-kollegal/article71783872.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:30:39.000Z"
-  },
-  {
-   "title": "NCP(SP)’s absence flags disunity in MVA ahead of Maharashtra Assembly’s Winter Session",
-   "link": "https://www.thehindu.com/news/national/maharashtra/ncpsps-absence-flags-disunity-in-mva-ahead-of-maharashtra-assemblys-winter-session/article71784510.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:28:14.000Z"
-  },
-  {
-   "title": "APSCHE to launch State-wide digital learning platform on December 7",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsche-to-launch-state-wide-digital-learning-platform-on-december-7/article71784464.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:24:37.000Z"
-  },
-  {
-   "title": "RTC buses under scrutiny for road accidents",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/rtc-buses-role-in-road-mishap-under-scrutiny/article71784335.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:21:44.000Z"
-  },
-  {
-   "title": "Delimitation law will freeze share of reserved seats, says Rahul Gandhi",
-   "link": "https://www.thehindu.com/news/national/delimitation-law-will-freeze-share-of-reserved-seats-says-rahul-gandhi/article71784333.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:19:06.000Z"
-  },
-  {
-   "title": "Khelo India torch rally held in Peddapalli",
-   "link": "https://www.thehindu.com/news/national/telangana/khelo-india-torch-rally-held-in-peddapalli/article71784560.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:18:04.000Z"
-  },
-  {
-   "title": "Three cyclists including two senior citizens feted for their Kashmir to Kanniyakumari ride",
-   "link": "https://www.thehindu.com/news/national/karnataka/three-cyclists-including-two-senior-citizens-feted-for-their-kashmir-to-kanyakumari-ride/article71783673.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:17:08.000Z"
-  },
-  {
-   "title": "Andhra Pradesh extends hub-and-spoke stroke care to six more government hospitals",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-extends-hub-and-spoke-stroke-care-to-six-more-government-hospitals/article71784359.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:16:22.000Z"
-  },
-  {
-   "title": "Vengara in Malappuram to host Saras Mela from Dec. 22",
-   "link": "https://www.thehindu.com/news/national/kerala/vengara-in-malappuram-to-host-saras-mela-from-dec-22/article71784219.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:16:17.000Z"
-  },
-  {
-   "title": "On Nitin Nabin’s visit to Ayodhya, Congress renews questions on Ram Temple donation theft",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/on-nitin-nabins-visit-to-ayodhya-congress-renews-questions-on-ram-temple-donation-theft/article71784211.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:15:37.000Z"
-  },
-  {
-   "title": "Stone laid for road to connect 120 tribal villages in Polavaram district",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/stone-laid-for-road-to-connect-120-tribal-villages-in-polavaram-district/article71784451.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:15:23.000Z"
-  },
-  {
-   "title": "Two elusive Western Ghats dragonflies rediscovered in Keralam after nearly a century",
-   "link": "https://www.thehindu.com/news/national/kerala/two-elusive-western-ghats-dragonflies-rediscovered-in-keralam-after-nearly-a-century/article71783341.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:11:52.000Z"
-  },
-  {
-   "title": "Textile Minister calls upon textile machinery manufacturers to go in for joint ventures with foreign companies",
-   "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-minister-calls-upon-textile-machinery-manufacturers-to-go-in-for-joint-ventures-with-foreign-companies/article71784463.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:11:37.000Z"
-  },
-  {
-   "title": "Telangana Cabinet approves 13 sectoral policies, targets 11 lakh jobs",
-   "link": "https://www.thehindu.com/news/national/telangana/telangana-cabinet-approves-13-sectoral-policies-targets-11-lakh-jobs/article71784534.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T16:05:42.000Z"
-  },
-  {
-   "title": "Visakhapatnam spine surgeon to deliver IOACON Silver Jubilee Oration 2026",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-spine-surgeon-to-deliver-ioacon-silver-jubilee-oration-2026/article71783877.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:48:28.000Z"
-  },
-  {
-   "title": "Woman found dead at matrimonial home on first wedding anniversary; family alleges dowry harassment",
-   "link": "https://www.thehindu.com/news/national/karnataka/woman-found-dead-at-matrimonial-home-on-first-wedding-anniversary-family-alleges-dowry-harassment/article71783581.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:47:57.000Z"
-  },
-  {
-   "title": "Sugar factory staff go on snap strike in Hidkal after worker dies",
-   "link": "https://www.thehindu.com/news/national/karnataka/sugar-factory-staff-go-on-snap-strike-in-hidkal-after-worker-dies/article71784178.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:45:33.000Z"
-  },
-  {
-   "title": "Delimitation is against to framework of Indian Constitution says senior Congress leader",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/delimitation-is-against-to-framework-of-indian-constitution-says-senior-congress-leader/article71783746.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:45:24.000Z"
-  },
-  {
-   "title": "Aquatic bird photo exhibition attracts large number of visitors",
-   "link": "https://www.thehindu.com/news/national/karnataka/aquatic-bird-photo-exhibition-attracts-large-number-of-visitors/article71783598.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:45:19.000Z"
-  },
-  {
-   "title": "DCC chief slams Asaduddin Owaisi for abstaining from voting on Delimitation Bill",
-   "link": "https://www.thehindu.com/news/national/telangana/dcc-chief-slams-asaduddin-owaisi-for-abstaining-from-voting-on-delimitation-bill/article71783984.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:43:36.000Z"
-  },
-  {
-   "title": "Temporary water supply disruption in Kurnool on December 9 for maintenance works",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/temporary-suspension-of-water-supply-to-kurnool-city-on-dec-9/article71783069.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:42:48.000Z"
-  },
-  {
-   "title": "Two arrested for attempting to murder man in Thrissur city",
-   "link": "https://www.thehindu.com/news/national/kerala/two-arrested-for-attempting-to-murder-man-in-thrissur-city/article71784167.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:42:41.000Z"
-  },
-  {
-   "title": "No government interference in cases against two MLAs, says D.K. Shivakumar",
-   "link": "https://www.thehindu.com/news/national/karnataka/no-government-interference-in-cases-against-two-mlas-says-dk-shivakumar/article71783875.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:42:35.000Z"
-  },
-  {
-   "title": "Science and maths championship prize distribution held",
-   "link": "https://www.thehindu.com/news/national/kerala/science-and-maths-championship-prize-distribution-held/article71783865.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:42:30.000Z"
-  },
-  {
-   "title": "Head constable marks Ambedkar’s death anniversary with charitable works in Parvatipuram",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/head-constable-marks-ambedkars-death-anniversary-with-charitable-works-in-parvatipuram/article71783612.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:42:26.000Z"
-  },
-  {
-   "title": "Former Rajamahendravaram city MLA Dr. Akula Satyanarayana passes away at 62",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/former-rajamahendravaram-city-mla-dr-akula-satyanarayana-passes-away-at-62/article71784100.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:42:22.000Z"
-  },
-  {
-   "title": "Home Guards Raising Day marked with ₹26.7 lakh in welfare assistance",
-   "link": "https://www.thehindu.com/news/national/telangana/home-guards-raising-day-marked-with-267-lakh-in-welfare-assistance/article71783999.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:40:12.000Z"
-  },
-  {
-   "title": "Sabarimala overcrowding ‘one-off,’ steps on to prevent recurrence: Devaswom Minister",
-   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-overcrowding-one-off-steps-on-to-prevent-recurrence-devaswom-minister/article71784070.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:39:47.000Z"
-  },
-  {
-   "title": "Jose K. Mani calls for translocation of wild jumbo Chakkakomban",
-   "link": "https://www.thehindu.com/news/national/kerala/jose-k-mani-calls-for-translocation-of-wild-jumbo-chakkakomban/article71784063.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:39:08.000Z"
-  },
-  {
-   "title": "Revanth to unveil 13 new policies at Invest Telangana Global Summit",
-   "link": "https://www.thehindu.com/news/national/telangana/revanth-to-unveil-13-new-policies-at-invest-telangana-global-summit/article71783528.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:35:21.000Z"
-  },
-  {
-   "title": "1.39 lakh drought-hit Yadgir farmers get ₹69.53 crore input subsidy",
-   "link": "https://www.thehindu.com/news/national/karnataka/139-lakh-drought-hit-yadgir-farmers-get-6953-crore-input-subsidy/article71783684.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:35:01.000Z"
-  },
-  {
-   "title": "PM in Madurai highlights: Modi assures full support, efforts to find permanent solution to Thirupparankundram deepam issue",
-   "link": "https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:33:59.000Z"
-  },
-  {
-   "title": "GCC to resume road-cutting, stormwater drain works from December 7",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/gcc-to-resume-road-cutting-stormwater-drain-works-from-december-7/article71783774.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:33:33.000Z"
-  },
-  {
-   "title": "A.P. Legislature sessions from Dec. 7; delimitation, women’s quota Bills to be main agenda",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:32:49.000Z"
-  },
-  {
-   "title": "Grassroots support growing for JSP: SUDA Chairman",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/grassroots-support-growing-for-jsp-suda-chairman/article71783618.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:32:19.000Z"
-  },
-  {
-   "title": "BRS ridicules claims of Uttam about availing more Krishna water than AP",
-   "link": "https://www.thehindu.com/news/national/telangana/brs-ridicules-claims-of-uttam-about-availing-more-krishna-water-than-ap/article71783692.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:28:44.000Z"
-  },
-  {
-   "title": "SP highlights key role played by home guards in police operations",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/superintendent-of-police-praises-home-guards-for-role-in-election-duty-and-police-operations/article71783185.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:26:01.000Z"
-  },
-  {
-   "title": "Three missing children from Nampally care home traced within 18 hours",
-   "link": "https://www.thehindu.com/news/national/telangana/three-missing-children-from-nampally-care-home-traced-within-18-hours/article71783834.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:22:41.000Z"
-  },
-  {
-   "title": "State government intervened to check irregularities in Vokkaligara sangha, says Karnataka Chief Minister",
-   "link": "https://www.thehindu.com/news/national/karnataka/state-government-intervened-to-check-irregularities-in-vokkaligara-sangha-says-karnataka-chief-minister/article71783602.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:19:09.000Z"
-  },
-  {
-   "title": "Minor French girl raped by hotel worker in Goa; zero FIR registered in Mangaluru",
-   "link": "https://www.thehindu.com/news/national/goa/french-teen-allegedly-raped-by-hotel-worker-in-goa-zero-fir-registered-in-mangaluru/article71783367.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:15:22.000Z"
-  },
-  {
-   "title": "‘Values of Buddhism and Ambedkar’s thoughts are guiding lights for a peaceful society’",
-   "link": "https://www.thehindu.com/news/national/karnataka/values-of-buddhism-and-ambedkars-thoughts-are-guiding-lights-for-a-peaceful-society/article71783742.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:15:12.000Z"
-  },
-  {
-   "title": "SpiceJet posts ₹705 crore March quarter loss; Ajay Singh says fundraising under way",
-   "link": "https://www.thehindu.com/news/national/spicejet-posts-705-crore-march-quarter-loss-ajay-singh-says-fundraising-under-way/article71783895.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:13:02.000Z"
-  },
-  {
-   "title": "Contraband drugs seized by Assam Rifles in Tripura",
-   "link": "https://www.thehindu.com/news/national/contraband-drugs-seized-by-assam-rifles-in-tripura/article71784022.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:11:43.000Z"
-  },
-  {
-   "title": "949 motorists caught driving drunk in special checks across four commissionerates of Hyderabad",
-   "link": "https://www.thehindu.com/news/national/telangana/949-motorists-caught-driving-drunk-in-special-checks-across-four-commissionerates-of-hyderabad/article71783941.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:11:22.000Z"
-  },
-  {
-   "title": "Dallas hosts 9th Sphatika Sahasra Lingarchana ceremony",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/dallas-hosts-9th-sphatika-sahasra-lingarchana-ceremony/article71783555.ece",
-   "source": "The Hindu - National",
-   "date": "2026-12-06T14:11:19.000Z"
   }
  ]
 }

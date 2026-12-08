@@ -1,23 +1,143 @@
 {
- "updated": "2026-12-07T13:50:55.961Z",
+ "updated": "2026-12-08T01:48:22.611Z",
  "items": [
+  {
+   "title": "A 17-year-old indicted on murder charges over Chinese chef’s death by assault in NYC subway",
+   "link": "https://www.thehindu.com/news/international/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/article71789600.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-08T01:34:21.000Z"
+  },
+  {
+   "title": "Accenture fires Americas CEO John Walsh over undisclosed relationship with employee",
+   "link": "https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-08T01:30:45.000Z"
+  },
+  {
+   "title": "Iran says four tankers on fire after hitting mines in Hormuz",
+   "link": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-08T01:11:14.000Z"
+  },
+  {
+   "title": "Trump plans to use money from TikTok settlement to fund giant arch",
+   "link": "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T23:36:01.000Z"
+  },
+  {
+   "title": "Brazil proposes tax on big tech companies",
+   "link": "https://www.thehindu.com/news/international/brazil-proposes-tax-on-big-tech-companies/article71789045.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T21:54:56.000Z"
+  },
+  {
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T21:16:30.000Z"
+  },
+  {
+   "title": "White House uses $300m in settlement funds for Trump's DC projects",
+   "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T20:59:09.000Z"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T20:04:54.000Z"
+  },
+  {
+   "title": "Talks on FTAs with U.S. and Canada making significant progress, Foreign Secretary tells House panel",
+   "link": "https://www.thehindu.com/news/national/talks-on-ftas-with-us-and-canada-making-significant-progress-foreign-secretary-tells-house-panel/article71788783.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T19:52:55.000Z"
+  },
+  {
+   "title": "Tanker carrying 23 Indians hit by projectile off Khor Fakkan; crew safe, says Sarbananda Sonowal",
+   "link": "https://www.thehindu.com/news/national/tanker-carrying-23-indians-hit-by-projectile-off-khor-fakkan-crew-safe-says-sarbananda-sonowal/article71788736.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T18:00:32.000Z"
+  },
+  {
+   "title": "Adopt path of dialogue, address legitimate demands: Mirwaiz on PoK protests",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/adopt-path-of-dialogue-address-legitimate-demands-mirwaiz-on-pok-protests/article71788418.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T17:59:35.000Z"
+  },
+  {
+   "title": "Colombia races to counter surge in drone bomb attacks by armed groups",
+   "link": "https://www.thehindu.com/news/international/colombia-races-to-counter-surge-in-drone-bomb-attacks-by-armed-groups/article71788705.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T17:53:33.000Z"
+  },
+  {
+   "title": "Yemen’s Houthis say Saudi strikes kill eight after Riyadh skyscraper hit",
+   "link": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T17:53:13.000Z"
+  },
+  {
+   "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+   "link": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T17:48:14.000Z"
+  },
+  {
+   "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
+   "link": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T17:44:36.000Z"
+  },
+  {
+   "title": "Iran's supreme leader has not given any permission for nuclear talks, nuclear chief says",
+   "link": "https://www.thehindu.com/news/international/irans-supreme-leader-has-not-given-any-permission-for-nuclear-talks-nuclear-chief-says/article71788639.ece",
+   "source": "The Hindu - World",
+   "date": "2026-12-07T17:39:27.000Z"
+  },
+  {
+   "title": "Former South African football star found murdered in Johannesburg",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T17:16:57.000Z"
+  },
+  {
+   "title": "Belgian murderer swaps clothes with daughter to escape prison",
+   "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T17:08:23.000Z"
+  },
+  {
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T15:21:07.000Z"
+  },
   {
    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
    "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
    "source": "BBC - World",
-   "date": "2026-12-07T13:04:24.000Z"
+   "date": "2026-12-07T14:50:45.000Z"
+  },
+  {
+   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+   "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T13:43:25.000Z"
+  },
+  {
+   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+   "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC - World",
+   "date": "2026-12-07T13:10:26.000Z"
   },
   {
    "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
    "link": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
    "source": "The Hindu - World",
    "date": "2026-12-07T12:49:30.000Z"
-  },
-  {
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "date": "2026-12-07T12:48:42.000Z"
   },
   {
    "title": "New 23-hour-a-day Wall Street trading kicks off",
@@ -780,60 +900,6 @@
    "link": "https://www.thehindu.com/news/international/syria-says-will-not-tolerate-any-violation-of-israel-truce-state-media/article71778595.ece",
    "source": "The Hindu - World",
    "date": "2026-12-04T18:03:09.000Z"
-  },
-  {
-   "title": "Iran's Revolutionary Guards say three oil tankers hit naval mines in Strait of Hormuz",
-   "link": "https://www.thehindu.com/news/international/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/article71778585.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T17:56:54.000Z"
-  },
-  {
-   "title": "Hezbollah will 'cut off' the hand of anyone who targets group: official",
-   "link": "https://www.thehindu.com/news/international/hezbollah-will-cut-off-the-hand-of-anyone-who-targets-group-official/article71778507.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T17:52:18.000Z"
-  },
-  {
-   "title": "Bangladesh's NCP cautions government against 'embracing' Pakistan while opposing India",
-   "link": "https://www.thehindu.com/news/international/bangladeshs-ncp-cautions-government-against-embracing-pakistan-while-opposing-india/article71778483.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T17:40:06.000Z"
-  },
-  {
-   "title": "Kremlin says it is hard to imagine negotiating with Europeans as 'transcript' dispute escalates with U.K. and France",
-   "link": "https://www.thehindu.com/news/international/kremlin-says-it-is-hard-to-imagine-negotiating-with-europeans-as-transcript-dispute-escalates-with-uk-and-france/article71778462.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T17:37:29.000Z"
-  },
-  {
-   "title": "Canadians see India’s economic potential, but trust deficit lingers",
-   "link": "https://www.thehindu.com/news/international/canadians-see-indias-economic-potential-but-trust-deficit-lingers/article71778266.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T16:04:03.000Z"
-  },
-  {
-   "title": "What we know about deadly accident at Russian nuclear centre",
-   "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "date": "2026-12-04T14:19:25.000Z"
-  },
-  {
-   "title": "AirAsia to impose carbon surcharge on international flights",
-   "link": "https://www.thehindu.com/news/international/airasia-to-impose-carbon-surcharge-on-international-fights/article71776394.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T13:48:36.000Z"
-  },
-  {
-   "title": "Indonesian riots linked to Papua independence kill 64, displace thousands",
-   "link": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T11:47:46.000Z"
-  },
-  {
-   "title": "Kremlin says Europe's participation in Ukraine talks now ‘problematic’",
-   "link": "https://www.thehindu.com/news/international/russia-summons-envoys-over-macron-burnham-fake-transcript/article71776502.ece",
-   "source": "The Hindu - World",
-   "date": "2026-12-04T11:13:12.000Z"
   }
  ]
 }
