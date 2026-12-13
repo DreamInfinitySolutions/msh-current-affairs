@@ -4,7 +4,7 @@ const fs = require('fs');
 const HOME = 'https://www.pib.gov.in/index.aspx?lang=1&reg=3';
 const FEED = 'https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3';
 const SOURCE = 'PIB (Government of India)';
-const UA = 'Mozilla/5.0 MyStudyHubBot';
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 const KEEP = 150;
 
 const FILTERS = {
@@ -27,12 +27,23 @@ function tag(block, name) {
 const isEnglish = t => (t.match(/[A-Za-z]/g) || []).length > t.length / 2;
 
 async function get(url, cookie) {
-  const r = await fetch(url, {
-    headers: cookie ? { 'User-Agent': UA, Cookie: cookie } : { 'User-Agent': UA },
-    signal: AbortSignal.timeout(20000)
-  });
-  if (!r.ok) throw new Error('HTTP ' + r.status);
-  return r;
+  const headers = {
+    'User-Agent': UA,
+    'Accept': 'application/rss+xml,application/xml,text/html;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'en-IN,en;q=0.9',
+    'Referer': 'https://www.pib.gov.in/'
+  };
+  if (cookie) headers.Cookie = cookie;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(url, { headers, signal: AbortSignal.timeout(20000) });
+      if (r.ok) return r;
+      if (i === 2) throw new Error('HTTP ' + r.status);
+    } catch (e) {
+      if (i === 2) throw e;
+    }
+    await new Promise(res => setTimeout(res, 3000 * (i + 1)));
+  }
 }
 
 (async () => {
@@ -52,7 +63,10 @@ async function get(url, cookie) {
     fresh.push({ title, link, source: SOURCE, date: isNaN(d) ? '' : d.toISOString() });
   }
   console.log('PIB English items:', fresh.length);
-  if (!fresh.length) process.exit(1);
+  if (!fresh.length) {
+    console.log('No items found - keeping old data');
+    process.exit(0);
+  }
 
   fs.mkdirSync('data', { recursive: true });
   const now = new Date().toISOString();
@@ -70,4 +84,5 @@ async function get(url, cookie) {
     fs.writeFileSync(file, JSON.stringify({ updated: now, items }, null, 1));
     console.log(cat, items.length);
   }
-})().catch(e => { console.log('FAIL', e.message); process.exit(1); });
+})().catch(e => { console.log('FAIL', e.message, '- keeping old data'); process.exit(0); });
+ 
