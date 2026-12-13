@@ -1,26 +1,21 @@
-// My Study Hub - current affairs fetcher (no packages needed, Node 20)
+// My Study Hub - current affairs fetcher, PIB (Government of India) only. Node 20, no packages.
 const fs = require('fs');
 
-const FEEDS = {
-  state: [
-    ['The Hindu - Telangana', 'https://www.thehindu.com/news/national/telangana/feeder/default.rss'],
-    ['The Hindu - Andhra Pradesh', 'https://www.thehindu.com/news/national/andhra-pradesh/feeder/default.rss']
-  ],
-  central: [
-    ['The Hindu - National', 'https://www.thehindu.com/news/national/feeder/default.rss'],
-    ['Indian Express - India', 'https://indianexpress.com/section/india/feed/']
-  ],
-  global: [
-    ['The Hindu - World', 'https://www.thehindu.com/news/international/feeder/default.rss'],
-    ['BBC - World', 'https://feeds.bbci.co.uk/news/world/rss.xml']
-  ]
-};
+const HOME = 'https://www.pib.gov.in/index.aspx?lang=1&reg=3';
+const FEED = 'https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3';
+const SOURCE = 'PIB (Government of India)';
+const UA = 'Mozilla/5.0 MyStudyHubBot';
+const KEEP = 150;
 
-const KEEP = 150; // max items kept per category
+const FILTERS = {
+  central: () => true,
+  state: t => /telangana|hyderabad|andhra|amaravati|vijayawada|visakhapatnam/i.test(t),
+  global: t => /\b(international|global|world|united nations|BRICS|G20|ASEAN|summit|bilateral|foreign|embassy|ambassador)\b/i.test(t)
+};
 
 function decode(s) {
   return s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
+    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
 }
 
 function tag(block, name) {
@@ -29,52 +24,50 @@ function tag(block, name) {
   return decode(m[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '')).trim();
 }
 
-function parse(xml, source) {
-  const out = [];
-  const items = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || [];
-  for (const it of items) {
-    const title = tag(it, 'title');
-    const link = tag(it, 'link');
-    if (!title || !link) continue;
-    const d = new Date(tag(it, 'pubDate'));
-    out.push({ title, link, source, date: isNaN(d) ? new Date().toISOString() : d.toISOString() });
-  }
-  return out;
-}
+const isEnglish = t => (t.match(/[A-Za-z]/g) || []).length > t.length / 2;
 
-async function getFeed(name, url) {
-  try {
-    const r = await fetch(url, {
-      headers: { 'User-Agent': 'Mozilla/5.0 MyStudyHubBot' },
-      signal: AbortSignal.timeout(20000)
-    });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const items = parse(await r.text(), name);
-    console.log('OK  ', name, items.length, 'items');
-    return items;
-  } catch (e) {
-    console.log('FAIL', name, e.message);
-    return [];
-  }
+async function get(url, cookie) {
+  const r = await fetch(url, {
+    headers: cookie ? { 'User-Agent': UA, Cookie: cookie } : { 'User-Agent': UA },
+    signal: AbortSignal.timeout(20000)
+  });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r;
 }
 
 (async () => {
+  // PIB remembers the language in a session cookie, so visit the English page first
+  let cookie = '';
+  try {
+    cookie = (await get(HOME)).headers.getSetCookie().map(c => c.split(';')[0]).join('; ');
+  } catch (e) { console.log('Home page failed:', e.message); }
+
+  const xml = await (await get(FEED, cookie)).text();
+  const fresh = [];
+  for (const it of xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || []) {
+    const title = tag(it, 'title');
+    const link = tag(it, 'link');
+    if (!title || !link || !isEnglish(title)) continue;
+    const d = new Date(tag(it, 'pubDate'));
+    fresh.push({ title, link, source: SOURCE, date: isNaN(d) ? '' : d.toISOString() });
+  }
+  console.log('PIB English items:', fresh.length);
+  if (!fresh.length) process.exit(1);
+
   fs.mkdirSync('data', { recursive: true });
-  let total = 0;
-  for (const cat of Object.keys(FEEDS)) {
-    let fresh = [];
-    for (const [name, url] of FEEDS[cat]) fresh = fresh.concat(await getFeed(name, url));
-    total += fresh.length;
+  const now = new Date().toISOString();
+  for (const cat of Object.keys(FILTERS)) {
     const file = 'data/' + cat + '.json';
     let old = [];
     try { old = JSON.parse(fs.readFileSync(file, 'utf8')).items || []; } catch (e) {}
-    const seen = new Set();
-    const merged = fresh.concat(old).filter(x => {
-      if (seen.has(x.link)) return false;
-      seen.add(x.link);
-      return true;
-    }).sort((a, b) => b.date.localeCompare(a.date)).slice(0, KEEP);
-    fs.writeFileSync(file, JSON.stringify({ updated: new Date().toISOString(), items: merged }, null, 1));
+    old = old.filter(x => x.source === SOURCE); // drops the old newspaper headlines
+    const map = new Map(old.map(x => [x.link, x]));
+    for (const x of fresh.filter(f => FILTERS[cat](f.title))) {
+      // PIB has no date in its feed: keep the date from when we first saw the item
+      map.set(x.link, { ...x, date: x.date || (map.get(x.link) || {}).date || now });
+    }
+    const items = [...map.values()].sort((a, b) => b.date.localeCompare(a.date)).slice(0, KEEP);
+    fs.writeFileSync(file, JSON.stringify({ updated: now, items }, null, 1));
+    console.log(cat, items.length);
   }
-  if (total === 0) { console.log('No items fetched from any feed'); process.exit(1); }
-})();
+})().catch(e => { console.log('FAIL', e.message); process.exit(1); });
